@@ -1,0 +1,104 @@
+@import "./fonts.css";
+@import "./reset.css";
+@import "./variables.css";
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-weight: 500;
+  letter-spacing: 0;
+  background-color: var(--color-yellow);
+  font-family: "Figtree", system-ui;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gray-950);
+}
+
+article {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-gray-950);
+  border-radius: 20px;
+  padding: var(--spacing-300);
+  box-shadow: 8px 8px;
+  transition: box-shadow ease-out 0.6s;
+  max-inline-size: 384px;
+  margin-inline: var(--spacing-300);
+
+  & > * {
+    margin-block: var(--spacing-150);
+  }
+
+  & > img:first-child {
+    margin-block-start: 0;
+    margin-block-end: var(--spacing-300);
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+  }
+
+  & h2 {
+    transition: color ease-out 0.6s;
+  }
+
+  & p {
+    color: var(--color-gray-500);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      box-shadow: 16px 16px;
+
+      & h2 {
+        color: var(--color-yellow);
+      }
+    }
+  }
+
+  &:focus-visible {
+    box-shadow: 16px 16px;
+
+    & h2 {
+      color: var(--color-yellow);
+    }
+  }
+}
+
+.tags {
+  padding: var(--spacing-50) var(--spacing-150);
+  background-color: var(--color-yellow);
+  border-radius: 4px;
+  display: inline-block;
+  margin: 0;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-150);
+  margin-block-start: var(--spacing-300);
+  margin-block-end: 0;
+
+  img {
+    width: 32px;
+    aspect-ratio: 1 / 1;
+  }
+
+  & .text-preset-3-bold {
+    font-size: 0.875rem;
+  }
+}
+
+.attribution {
+  font-family: initial;
+  font-size: 0.6875rem;
+  text-align: center;
+  position: absolute;
+  bottom: 0.7em;
+  inline-size: 100%;
+
+  a {
+    color: hsl(228, 45%, 44%);
+  }
+}
